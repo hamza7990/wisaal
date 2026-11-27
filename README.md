@@ -73,3 +73,14 @@ The tests pump each screen and check a key piece of text or a semantic label.
   in the tests and by passing a denied `initialMicrophone` or `initialCamera`.
 - The design's animated splash file (`/brand/logo-animation.html`) is not in
   `design-src/`, so the splash fades in the static logo instead.
+
+## Screenshots
+
+Rendered from the Flutter widgets at 390 x 844 (phone size).
+
+| | |
+|---|---|
+| ![Splash](docs/screenshots/01_splash.png) | ![Conversation](docs/screenshots/02_home.png) |
+| ![Modality](docs/screenshots/03_modality.png) | ![Speech permission](docs/screenshots/04_speech_permission.png) |
+| ![Settings](docs/screenshots/05_settings.png) | ![Quick statements](docs/screenshots/06_quick_manager.png) |
+| ![Contexts](docs/screenshots/07_contexts_manager.png) | |
