@@ -1,0 +1,38 @@
+# Flutter and Dart build outputs
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/coverage/
+**/.widget_preview/
+**/doc/api/
+**/*.iml
+**/.idea/
+**/.vscode/
+
+# Platform build outputs and local settings
+**/android/.gradle/
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.*
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/ios/Pods/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/.last_build_id
+*.apk
+*.aab
+*.ipa
+*.app
+app.*.symbols
+app.*.map.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
+*.swp
